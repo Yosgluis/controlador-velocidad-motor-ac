@@ -1,0 +1,52 @@
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# VS Code / IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# Build outputs & binaries
+*.bin
+*.elf
+*.map
+*.hex
+build/
+dist/
+
+# OS & Temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+
+# test output & cache
+Testing/
+.cache/
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+*.so.*
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
